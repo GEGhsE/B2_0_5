@@ -1946,7 +1946,8 @@ function showCheer() {
 ═════════════════════════════════ */
 function openTeacherMenu() {
   // 학생 링크 모드면 DOM에서 이미 제거됐을 것이므로 보호용 가드
-  if (CURRENT_MODE === 'studentLink') return;
+  // [수정] 변수 이름과 값이 실제와 달라 선생님 설정이 열리지 않던 문제를 고쳤습니다.
+  if (MODE === 'student-link') return;
 
   const input = el('tm-exec-input');
   const disconnectBtn = el('tm-disconnect-btn');
